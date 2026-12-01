@@ -1,6 +1,6 @@
 # Hi, I'm Jeff 👋
 
-**Applied AI engineer.** I spent 10 years hiring software engineers. Two years ago I started building with coding agents (Claude Code, Codex, Cursor, Grok Bot), and now I ship production software myself.
+**Applied AI engineer.** I spent 10 years hiring software engineers. Two years ago I started building with Claude Code, and now I ship production software myself.
 
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Bun](https://img.shields.io/badge/-Bun-000000?style=flat-square&logo=bun&logoColor=white)

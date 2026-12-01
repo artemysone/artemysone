@@ -16,7 +16,7 @@
 - Applied AI is how most people will end up using AI, at work and at home. Getting it into everyday life is the real challenge of the next few years. I think that matters more now than whose frontier model is on top.
 - Agents should make people's lives better by taking the repetitive work that isn't worth their time. That's why I'm building Coffeeshop. Your agent does the sorting and the outreach, and you show up for the conversation.
 
-## <img src="./assets/coffeeshop-logo.svg" width="24" height="24" align="top" /> Coffeeshop
+## Coffeeshop <img src="./assets/coffeeshop-logo.svg" width="24" height="24" align="top" />
 
 Remember when the next big thing in your career started over coffee? Someone you trusted said "you two should meet." You sat down for half an hour, and the first conversation was already worth having. No cold messages, no LinkedIn InMail, no resume dropped into a pile.
 

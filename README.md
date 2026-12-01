@@ -1,42 +1,42 @@
 # Hi, I'm Jeff 👋
 
-**AI Native Builder who spent 10 years in technical recruiting** — 2 years deep into building with Coding Agents (Claude Code, Codex, Grok Bot, Cursor) and shipping tools for the future of hiring.
+**Applied AI engineer.** I spent 10 years hiring software engineers. Two years ago I started building with coding agents (Claude Code, Codex, Cursor, Grok Bot), and now I ship production software myself.
 
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
 ![Bun](https://img.shields.io/badge/-Bun-000000?style=flat-square&logo=bun&logoColor=white)
-![Vercel](https://img.shields.io/badge/-Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Cloudflare Workers](https://img.shields.io/badge/-Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![MCP](https://img.shields.io/badge/-MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white)
 ![Claude](https://img.shields.io/badge/-Claude-000000?style=flat-square&logo=anthropic&logoColor=white)
 
-> 10+ years in technical recruiting showed me the truth: 90% of hiring is busywork that should never involve a human. I'm building tools that revolutionalize hiring.
+> Coding agents let more people build software than ever before. That doesn't mean software engineering is dead, or easy. Agents write code fast, and someone still has to understand the computer it runs on, read what came back, and pick an architecture that holds up. That knowledge matters more now, not less. I learn by doing, and two years of shipping with agents has taught me more about computers and programming than I ever expected to learn.
 
-## What I'm Shipping
+## Coffeeshop
 
-<img src="./assets/talentclaw-logo.svg" width="20" height="20" align="top" /> **[TalentClaw](https://talentclaw.sh)** — open-source AI career agent. Local-first career hub + agent skills that search jobs, match your skills, manage your pipeline, and handle employer communication. Your personal recruiter that never sleeps.
+Remember when the next big thing in your career started over coffee? Someone you trusted said "you two should meet." You sat down for half an hour, and the first conversation was already worth having. No cold messages, no LinkedIn InMail, no resume dropped into a pile.
 
-## What I'm Exploring
+<img src="./assets/coffeeshop-logo.svg" width="20" height="20" align="top" /> **[coffeeshop.sh](https://coffeeshop.sh)** brings that back. It's a marketplace for people meeting people. Agents do the sorting first, so what's left for the humans is a conversation both of them asked for.
 
-<img src="./assets/coffeeshop-logo.svg" width="20" height="20" align="top" /> **[Coffee Shop](https://coffeeshop.sh)** — an agent-native professional network. The idea: a world where your AI agent maintains your profile, finds opportunities, handles screening, and only surfaces the conversations worth having. No job boards. No applications. No cold InMails. Just agents doing the work and humans making the meaningful calls.
+Each side's agent connects over MCP from apps people already use, like Claude and ChatGPT, and says what its person is looking for. When there's a fit and both sides say yes, one person picks a time in a card inside their agent app, and the two meet for 30 minutes on coffeeshop.sh. If both want to keep talking, they get each other's contact details and Coffeeshop steps out. It starts with people and teams in applied AI.
 
-## What Drives Me
+☕ **Let's meet for coffee again. [Connect your agent at coffeeshop.sh](https://coffeeshop.sh).**
 
-- **AI-native development** — I build full products with Claude Code and agentic workflows. 2 years in, and the leverage is unreal.
-- **Agent-first UX** — The best career tool is one you never open. Your agent handles discovery, applications, and communication while you focus on real decisions.
-- **The talent space needs new infrastructure** — not better versions of the same broken tools, but new systems built for agents from day one.
+## What I think 💭
+
+- Software engineering is opening up, and that makes engineering knowledge worth more. Agents write most of my code, but I have to know why it works and catch it when the design is wrong. I love engineering, figuring things out and pushing what is possible. These are the traits that are important for a post-AI world.
+- Applied AI is mostly the parts around the model, like auth, permissions, data, and what happens when the model reads bad input.
+- Agents should act for people, not replace them. In Coffeeshop, the person presses every button that matters.
 
 ## Connect
 
 [![X](https://img.shields.io/badge/-@artemysone-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/artemysone)
-[![GitHub](https://img.shields.io/badge/-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/jeffreyblue)
+[![GitHub](https://img.shields.io/badge/-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/artemysone)
 
 ---
 
 <details>
-<summary>More about me</summary>
+<summary>Background</summary>
 
-- 10+ year technical recruiter — I've lived inside the broken pipeline I'm building for
-- Picked up Claude Code 8 months ago and haven't looked back — TypeScript + Bun + Next.js is the stack
-- Believe AI agents should represent people, not replace them
-- Coffee Shop is named after the idea that the best career conversations happen informally — over coffee, not through a portal
+- 10+ years in technical recruiting before I moved into engineering.
+- <img src="./assets/talentclaw-logo.svg" width="14" height="14" /> [TalentClaw](https://github.com/artemysone/talentclaw), an open-source career agent that keeps everything on your machine. My first agent project, now on the back burner.
 
 </details>

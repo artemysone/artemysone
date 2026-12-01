@@ -30,13 +30,3 @@ Each side's agent connects over MCP from apps people already use, like Claude an
 
 [![X](https://img.shields.io/badge/-@artemysone-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/artemysone)
 [![GitHub](https://img.shields.io/badge/-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/artemysone)
-
----
-
-<details>
-<summary>Background</summary>
-
-- 10+ years in technical recruiting before I moved into engineering.
-- <img src="./assets/talentclaw-logo.svg" width="14" height="14" /> [TalentClaw](https://github.com/artemysone/talentclaw), an open-source career agent that keeps everything on your machine. My first agent project, now on the back burner.
-
-</details>

@@ -23,8 +23,8 @@ Each side's agent connects over MCP from apps people already use, like Claude an
 ## What I think 💭
 
 - Software engineering is opening up, and that makes engineering knowledge worth more. Agents write most of my code, but I have to know why it works and catch it when the design is wrong. I love engineering, figuring things out and pushing what is possible. These are the traits that are important for a post-AI world.
-- Applied AI is mostly the parts around the model, like auth, permissions, data, and what happens when the model reads bad input.
-- Agents should act for people, not replace them. In Coffeeshop, the person presses every button that matters.
+- Applied AI is how most people will end up using AI, at work and at home. Getting it into everyday life is the real challenge of the next few years. I think that matters more now than whose frontier model is on top.
+- Agents should make people's lives better by taking the repetitive work that isn't worth their time. That's why I'm building Coffeeshop. Your agent does the sorting and the outreach, and you show up for the conversation.
 
 ## Connect
 
